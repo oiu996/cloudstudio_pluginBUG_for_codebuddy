@@ -1,0 +1,2 @@
+# cloudstudio_pluginBUG_for_codebuddy
+CloudStudio 中插件 CodeBuddy的bug
